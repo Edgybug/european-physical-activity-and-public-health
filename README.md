@@ -46,7 +46,7 @@ All three indicators refer to **2022**. GDP per capita is expressed in current e
 
 The project is organised into two Jupyter notebooks:
 
-1. **`01_data_preparation.ipynb`** — explores the raw WHO and Eurostat datasets, extracts the relevant 2022 observations, examines data quality and geographical coverage, standardises country identifiers, validates the analytical variables, establishes the common 35-country sample, and integrates the datasets into a processed analytical dataset.
+1. **`01_data_exploration.ipynb`** — explores the raw WHO and Eurostat datasets, extracts the relevant 2022 observations, examines data quality and geographical coverage, standardises country identifiers, validates the analytical variables, establishes the common 35-country sample, and integrates the datasets into a processed analytical dataset.
 2. **`02_statistical_analysis.ipynb`** — performs exploratory data analysis, examines distributions and potential outliers, calculates Pearson and Spearman correlations, conducts correlation hypothesis tests, applies Holm's correction for multiple testing, visualises the relationships, and discusses the conclusions and limitations.
 
 Spearman correlation is treated as the primary correlation measure in the interpretation, with Pearson correlation used as a complementary analysis. Statistical significance is assessed at the 0.05 level, with Holm correction applied to the three primary Spearman tests.
